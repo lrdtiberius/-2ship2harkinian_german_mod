@@ -1,0 +1,7 @@
+Dieses Projekt enthält keinen Nintendo-Code und keine Nintendo-Assets.
+
+German Translation & Installer by Lrd.Tiberius.
+
+Der Installer automatisiert ausschließlich den lokalen Buildvorgang aus dem
+öffentlichen Quellcodeprojekt sowie die Erzeugung deutscher Ressourcen aus einer
+vom Benutzer bereitgestellten, kompatiblen PAL-ROM.
